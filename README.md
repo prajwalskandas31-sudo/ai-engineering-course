@@ -1,6 +1,6 @@
 # AI Engineering Course — Tech with Prajwal
 
-A free, module-by-module course on Artificial Intelligence: from the fundamentals and Python through Machine Learning, Deep Learning, Computer Vision and NLP.
+Learn AI with me, module by module: from the fundamentals and Python through Machine Learning, Deep Learning, Computer Vision and NLP.
 
 Each module has three parts that link to each other:
 
@@ -33,5 +33,5 @@ Each module has three parts that link to each other:
 
 ## About
 
-Created and taught by **Prajwal Skanda S**, Generative AI Engineer.
+Created and taught by **Prajwal Skanda S**, AI Engineer.
 [LinkedIn](https://www.linkedin.com/in/prajwal-skanda-s-643933248) · [GitHub](https://github.com/prajwalskandas31-sudo) · [YouTube](https://www.youtube.com/@TechWithPrajwalAI)
